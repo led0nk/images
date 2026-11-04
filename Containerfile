@@ -32,8 +32,8 @@ RUN dnf install -y \
         nodejs22-npm \
         nmap \
         zoxide \
-        neovim \
-        pprof
+        neovim 
+        # pprof
 
 RUN dnf install -y \
         goverlay \
