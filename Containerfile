@@ -8,7 +8,6 @@ FROM $BASE_IMAGE:$FEDORA_VERSION
 #        firefox-langpacks
 
 COPY etc/yum.repos.d/ghostty.repo /etc/yum.repos.d/
-COPY etc/yum.repos.d/hyprland.repo /etc/yum.repos.d/
 COPY etc/yum.repos.d/swayfx.repo /etc/yum.repos.d/
 
 RUN dnf install -y \
@@ -80,15 +79,6 @@ RUN dnf install -y \
         imv \
         mpv \
         yq
-
-RUN dnf install -y \
-        hyprland \
-        hyprlock \
-        hypridle \
-        hyprland-guiutils \
-        xdg-desktop-portal-hyprland \
-        hyprpolkitagent \
-        hyprshot
 
 # Enabled image-wide so a fresh user gets dock/undock handling without setup.
 RUN systemctl --global enable kanshi.service
