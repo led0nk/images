@@ -67,8 +67,7 @@ RUN dnf install -y \
         pamixer \
         swappy \
         clipman \
-        dunst \
-        SwayNotificationCenter \
+        mako \
         grim \
         slurp \
         grimshot \
